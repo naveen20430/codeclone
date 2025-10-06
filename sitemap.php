@@ -27,6 +27,7 @@
                             <li style="margin-bottom: 10px;"><a href="index.php" style="color: #0066cc; text-decoration: none;"><i class="fas fa-chevron-right" style="margin-right: 8px; font-size: 12px;"></i>Homepage</a></li>
                             <li style="margin-bottom: 10px;"><a href="about.php" style="color: #0066cc; text-decoration: none;"><i class="fas fa-chevron-right" style="margin-right: 8px; font-size: 12px;"></i>About Us</a></li>
                             <li style="margin-bottom: 10px;"><a href="team.php" style="color: #0066cc; text-decoration: none;"><i class="fas fa-chevron-right" style="margin-right: 8px; font-size: 12px;"></i>Our Team</a></li>
+                            <li style="margin-bottom: 10px;"><a href="certifications.php" style="color: #0066cc; text-decoration: none;"><i class="fas fa-chevron-right" style="margin-right: 8px; font-size: 12px;"></i>Certifications</a></li>
                             <li style="margin-bottom: 10px;"><a href="contact.php" style="color: #0066cc; text-decoration: none;"><i class="fas fa-chevron-right" style="margin-right: 8px; font-size: 12px;"></i>Contact Us</a></li>
                         </ul>
                     </div>
