@@ -1,0 +1,52 @@
+<svg width="600" height="400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f8f9fa"/>
+      <stop offset="100%" style="stop-color:#e9ecef"/>
+    </linearGradient>
+  </defs>
+  
+  <rect width="600" height="400" fill="url(#bgGrad)"/>
+  
+  <!-- Desk -->
+  <rect x="50" y="300" width="500" height="100" fill="#8B4513" rx="10"/>
+  
+  <!-- Computer Monitor -->
+  <rect x="200" y="180" width="200" height="120" fill="#2c3e50" rx="5"/>
+  <rect x="210" y="190" width="180" height="100" fill="#ecf0f1"/>
+  
+  <!-- Charts on screen -->
+  <rect x="220" y="200" width="60" height="40" fill="#0066cc" opacity="0.7"/>
+  <rect x="290" y="210" width="60" height="30" fill="#28a745" opacity="0.7"/>
+  <rect x="220" y="250" width="130" height="30" fill="#ffc107" opacity="0.7"/>
+  
+  <!-- Calculator -->
+  <rect x="450" y="250" width="80" height="100" fill="#34495e" rx="5"/>
+  <rect x="460" y="260" width="60" height="20" fill="#2ecc71"/>
+  
+  <!-- Calculator buttons -->
+  <circle cx="470" cy="290" r="5" fill="#ecf0f1"/>
+  <circle cx="485" cy="290" r="5" fill="#ecf0f1"/>
+  <circle cx="500" cy="290" r="5" fill="#ecf0f1"/>
+  <circle cx="470" cy="305" r="5" fill="#ecf0f1"/>
+  <circle cx="485" cy="305" r="5" fill="#ecf0f1"/>
+  <circle cx="500" cy="305" r="5" fill="#ecf0f1"/>
+  
+  <!-- Papers -->
+  <rect x="100" y="220" width="80" height="60" fill="white" stroke="#ddd"/>
+  <line x1="110" y1="230" x2="170" y2="230" stroke="#666" stroke-width="2"/>
+  <line x1="110" y1="240" x2="160" y2="240" stroke="#666" stroke-width="1"/>
+  <line x1="110" y1="250" x2="165" y2="250" stroke="#666" stroke-width="1"/>
+  
+  <!-- Pen -->
+  <line x1="350" y1="280" x2="380" y2="270" stroke="#e74c3c" stroke-width="3"/>
+  <circle cx="350" cy="280" r="2" fill="#e74c3c"/>
+  
+  <!-- Coffee Cup -->
+  <ellipse cx="120" cy="320" rx="15" ry="8" fill="#8B4513"/>
+  <rect x="105" y="315" width="30" height="20" fill="#d4edda" rx="15"/>
+  
+  <!-- Title -->
+  <text x="300" y="50" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#0066cc">Professional Accounting</text>
+  <text x="300" y="80" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#666">Expert Financial Services</text>
+</svg>
