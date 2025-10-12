@@ -6,10 +6,10 @@
             <div class="footer-content">
                 <div class="footer-section">
                     <div class="footer-logo">
-                        <img src="images/logo-white.svg" alt="Global FPO Logo">
-                        <h3>Global FPO</h3>
+                        <img src="images/logo.jpg" alt="Bookevo Logo">
+                        <h3>Bookevo</h3>
                     </div>
-                    <p>Global FPO is an outsourced accounting firm. We have experts who can provide comprehensive accounting, bookkeeping, tax preparation, and CFO services to businesses worldwide.</p>
+                    <p>Bookevo is an outsourced accounting firm. We have experts who can provide comprehensive accounting, bookkeeping, tax preparation, and CFO services to businesses worldwide.</p>
                     <div class="social-links">
                         <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
                         <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
@@ -47,19 +47,17 @@
                     <div class="contact-details">
                         <div class="contact-item">
                             <i class="fas fa-map-marker-alt"></i>
-                            <p>Global FPO Office<br>Business District<br>International Plaza</p>
+                            <p>Bookevo Office<br>Business District<br>International Plaza</p>
                         </div>
                         <div class="contact-item">
                             <i class="fas fa-phone"></i>
                             <div>
-                                <p>+61 (485) 921-100</p>
-                                <p>+1 (347) 781-5928</p>
-                                <p>+44 (7700) 170-900</p>
+                                <p>+1-855-521-7512</p>
                             </div>
                         </div>
                         <div class="contact-item">
                             <i class="fas fa-envelope"></i>
-                            <p>contact@globalfpo.com</p>
+                            <p>contact@bookevo.com</p>
                         </div>
                     </div>
                 </div>
@@ -88,7 +86,7 @@
             <div class="container">
                 <div class="footer-bottom-content">
                     <div class="copyright">
-                        <p>&copy; <?php echo date('Y'); ?> Global FPO. All rights reserved.</p>
+                        <p>&copy; <?php echo date('Y'); ?> Bookevo. All rights reserved.</p>
                     </div>
                     <div class="footer-bottom-links">
                         <a href="privacy-policy.php">Privacy Policy</a>

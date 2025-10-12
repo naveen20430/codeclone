@@ -26,7 +26,7 @@
             <div class="container">
                 <div class="section-header">
                     <h2>Professional CFO Services</h2>
-                    <p>Global FPO provides fractional CFOs to CPA and accounting firms with strategic financial expertise</p>
+                    <p>Bookevo provides fractional CFOs to CPA and accounting firms with strategic financial expertise</p>
                 </div>
                 
                 <div style="max-width: 1000px; margin: 0 auto; margin-bottom: 60px;">
@@ -264,7 +264,7 @@
                     <p>Partner with our experienced CFOs to drive your business growth and improve financial performance</p>
                     <div class="contact-buttons">
                         <a href="contact.php" class="btn btn-primary">Schedule Consultation</a>
-                        <a href="tel:+61485921100" class="btn btn-secondary">Call Now</a>
+                        <a href="tel:+18555217512" class="btn btn-secondary">Call Now</a>
                     </div>
                 </div>
             </div>

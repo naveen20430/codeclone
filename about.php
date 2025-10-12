@@ -5,7 +5,7 @@
             <div class="container">
                 <div class="hero-content" style="grid-template-columns: 1fr; text-align: center;">
                     <div class="hero-text">
-                        <h1 style="color: white;">About Global FPO</h1>
+                        <h1 style="color: white;">About Bookevo</h1>
                         <p class="hero-subtitle" style="color: rgba(255,255,255,0.9);">Your trusted partner in outsourced accounting and financial services</p>
                     </div>
                 </div>
@@ -17,7 +17,7 @@
             <div class="container">
                 <div class="section-header">
                     <h2>Who We Are</h2>
-                    <p>Global FPO is a leading outsourced accounting firm providing comprehensive financial services to businesses worldwide</p>
+                    <p>Bookevo is a leading outsourced accounting firm providing comprehensive financial services to businesses worldwide</p>
                 </div>
                 
                 <div style="max-width: 1000px; margin: 0 auto;">
@@ -25,7 +25,7 @@
                         <div>
                             <h3 style="font-size: 2rem; margin-bottom: 20px; color: #333;">Our Story</h3>
                             <p style="font-size: 1.1rem; line-height: 1.7; color: #666; margin-bottom: 20px;">
-                                Founded with a vision to provide exceptional accounting and bookkeeping services, Global FPO has grown into a trusted partner for businesses across Australia, the United States, and the United Kingdom.
+                                Founded with a vision to provide exceptional accounting and bookkeeping services, Bookevo has grown into a trusted partner for businesses across Australia, the United States, and the United Kingdom.
                             </p>
                             <p style="font-size: 1.1rem; line-height: 1.7; color: #666; margin-bottom: 20px;">
                                 We understand that managing financial records can be complex and time-consuming. That's why we've assembled a team of certified professionals who specialize in delivering accurate, timely, and cost-effective financial solutions.
@@ -133,11 +133,11 @@
             </div>
         </section>
 
-        <!-- Why Choose Global FPO -->
+        <!-- Why Choose Bookevo -->
         <section class="services-overview">
             <div class="container">
                 <div class="section-header">
-                    <h2>Why Choose Global FPO?</h2>
+                    <h2>Why Choose Bookevo?</h2>
                     <p>Discover the advantages of partnering with our experienced team</p>
                 </div>
                 
@@ -197,7 +197,7 @@
         <section class="contact-cta" style="background: linear-gradient(135deg, #333 0%, #555 100%);">
             <div class="container">
                 <div class="section-header" style="margin-bottom: 50px;">
-                    <h2 style="color: white;">Global FPO by Numbers</h2>
+                    <h2 style="color: white;">Bookevo by Numbers</h2>
                     <p style="color: rgba(255,255,255,0.8);">Our track record speaks for itself</p>
                 </div>
                 

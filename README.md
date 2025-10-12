@@ -1,6 +1,6 @@
-# Global FPO Website Clone
+# Bookevo Website Clone
 
-A PHP-based clone of the Global FPO (Outsourced Accounting & Bookkeeping Firm) website with separate header and footer files for easy maintenance.
+A PHP-based clone of the Bookevo (Outsourced Accounting & Bookkeeping Firm) website with separate header and footer files for easy maintenance.
 
 ## Project Structure
 
@@ -23,8 +23,7 @@ codeclone/
 │   ├── cfo-services.php    # CFO services
 │   └── vat-services.php    # VAT services
 ├── images/
-│   ├── logo.svg            # Main logo (SVG)
-│   ├── logo-white.svg      # White logo for footer (SVG)
+│   ├── logo.jpg            # Main logo (JPG)
 │   └── hero-accounting.svg # Hero section image (SVG)
 └── README.md           # This documentation
 ```
@@ -71,7 +70,7 @@ codeclone/
 
 ## Services Included
 
-Based on the original Global FPO website content:
+Based on the original Bookevo website content:
 
 1. **Bookkeeping Services** - Professional bookkeeping for accurate financial records
 2. **CFO Services** - Fractional CFOs, management reports, KPIs, cash flow projections
@@ -88,10 +87,8 @@ Based on the original Global FPO website content:
 
 ## Contact Information
 
-- **Australia**: +61 (485) 921-100
-- **USA**: +1 (347) 781-5928
-- **UK**: +44 (7700) 170-900
-- **Email**: contact@globalfpo.com
+- **Phone**: +1-855-521-7512
+- **Email**: contact@bookevo.com
 
 ## Installation & Setup
 
@@ -103,9 +100,8 @@ Based on the original Global FPO website content:
    - Copy all files to your web server directory
    - Ensure the `images/` directory has proper permissions
    - Add your logo images to the `images/` directory:
-     - `logo.png` (main logo)
-     - `logo-white.png` (footer logo)
-     - `hero-accounting.jpg` (hero section image)
+     - `logo.jpg` (main logo)
+     - `hero-accounting.svg` (hero section image)
 
 3. **Customization**:
    - Update contact information in `header.php` and `footer.php`

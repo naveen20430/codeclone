@@ -26,7 +26,7 @@
             <div class="container">
                 <div class="section-header">
                     <h2>Comprehensive VAT & Sales Tax Solutions</h2>
-                    <p>Global FPO offers sales tax services to clients responsible for collecting and submitting sales taxes in all states</p>
+                    <p>Bookevo offers sales tax services to clients responsible for collecting and submitting sales taxes in all states</p>
                 </div>
                 
                 <div style="max-width: 1000px; margin: 0 auto; margin-bottom: 60px;">
@@ -79,7 +79,7 @@
                     <p>Let our experts handle your sales tax compliance while you focus on your business</p>
                     <div class="contact-buttons">
                         <a href="contact.php" class="btn btn-primary">Get Started</a>
-                        <a href="tel:+61485921100" class="btn btn-secondary">Call Now</a>
+                        <a href="tel:+18555217512" class="btn btn-secondary">Call Now</a>
                     </div>
                 </div>
             </div>

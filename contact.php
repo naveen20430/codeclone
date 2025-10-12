@@ -5,7 +5,7 @@
             <div class="container">
                 <div class="hero-content" style="grid-template-columns: 1fr; text-align: center;">
                     <div class="hero-text">
-                        <h1 style="color: white;">Contact Global FPO</h1>
+                        <h1 style="color: white;">Contact Bookevo</h1>
                         <p class="hero-subtitle" style="color: rgba(255,255,255,0.9);">Get in touch with our team of accounting professionals</p>
                     </div>
                 </div>
@@ -27,9 +27,7 @@
                         </div>
                         <h3>Call Us</h3>
                         <div style="margin-bottom: 20px;">
-                            <p style="margin-bottom: 10px;"><strong>Australia:</strong> +61 (485) 921-100</p>
-                            <p style="margin-bottom: 10px;"><strong>USA:</strong> +1 (347) 781-5928</p>
-                            <p style="margin-bottom: 10px;"><strong>UK:</strong> +44 (7700) 170-900</p>
+                            <p style="margin-bottom: 10px;"><strong>Phone:</strong> +1-855-521-7512</p>
                         </div>
                         <p>Available 24/7 for your convenience</p>
                     </div>
@@ -39,7 +37,7 @@
                             <i class="fas fa-envelope"></i>
                         </div>
                         <h3>Email Us</h3>
-                        <p style="margin-bottom: 20px;"><strong>contact@globalfpo.com</strong></p>
+                        <p style="margin-bottom: 20px;"><strong>contact@bookevo.com</strong></p>
                         <p>Send us an email and we'll get back to you within 24 hours</p>
                     </div>
 

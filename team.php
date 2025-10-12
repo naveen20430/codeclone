@@ -17,7 +17,7 @@
             <div class="container">
                 <div class="section-header">
                     <h2>Our Team Qualifications</h2>
-                    <p>Global FPO's team consists of highly qualified professionals with diverse expertise</p>
+                    <p>Bookevo's team consists of highly qualified professionals with diverse expertise</p>
                 </div>
                 
                 <div class="team-qualifications">
@@ -118,24 +118,10 @@
                 
                 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px;">
                     <div style="text-align: center; padding: 30px; background: white; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
-                        <i class="fas fa-flag" style="font-size: 3rem; color: #28a745; margin-bottom: 20px;"></i>
-                        <h3>Australia Team</h3>
-                        <p><strong>Phone:</strong> +61 (485) 921-100</p>
-                        <p>Serving Australian businesses with local accounting expertise and ASIC compliance knowledge</p>
-                    </div>
-
-                    <div style="text-align: center; padding: 30px; background: white; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
-                        <i class="fas fa-flag-usa" style="font-size: 3rem; color: #0066cc; margin-bottom: 20px;"></i>
-                        <h3>USA Team</h3>
-                        <p><strong>Phone:</strong> +1 (347) 781-5928</p>
-                        <p>US-based CPAs and tax professionals specializing in federal and state tax compliance</p>
-                    </div>
-
-                    <div style="text-align: center; padding: 30px; background: white; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
-                        <i class="fas fa-flag" style="font-size: 3rem; color: #e74c3c; margin-bottom: 20px;"></i>
-                        <h3>UK Team</h3>
-                        <p><strong>Phone:</strong> +44 (7700) 170-900</p>
-                        <p>British accountants with HMRC compliance expertise and VAT specialization</p>
+                        <i class="fas fa-phone" style="font-size: 3rem; color: #28a745; margin-bottom: 20px;"></i>
+                        <h3>Global Team</h3>
+                        <p><strong>Phone:</strong> +1-855-521-7512</p>
+                        <p>Our global team of accounting professionals serving businesses worldwide with comprehensive financial services</p>
                     </div>
                 </div>
             </div>

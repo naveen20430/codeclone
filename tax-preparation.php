@@ -26,7 +26,7 @@
             <div class="container">
                 <div class="section-header">
                     <h2>Tax Return Types We Handle</h2>
-                    <p>Global FPO provides expert tax preparers for US-based CPAs & tax firms, handling basic to high-complexity returns</p>
+                    <p>Bookevo provides expert tax preparers for US-based CPAs & tax firms, handling basic to high-complexity returns</p>
                 </div>
                 
                 <div class="services-grid" id="tax-types">
@@ -141,7 +141,7 @@
                     <p>Partner with our certified tax professionals for accurate, timely, and compliant tax returns</p>
                     <div class="contact-buttons">
                         <a href="contact.php" class="btn btn-primary">Get Quote</a>
-                        <a href="tel:+61485921100" class="btn btn-secondary">Call Now</a>
+                        <a href="tel:+18555217512" class="btn btn-secondary">Call Now</a>
                     </div>
                 </div>
             </div>

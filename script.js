@@ -1,4 +1,4 @@
-// Global FPO Website JavaScript
+// Bookevo Website JavaScript
 
 document.addEventListener('DOMContentLoaded', function() {
     // Mobile Menu Toggle
@@ -314,8 +314,7 @@ window.addEventListener('scroll', debouncedScrollHandler);
 function preloadImages() {
     const imagesToPreload = [
         'images/hero-accounting.svg',
-        'images/logo.svg',
-        'images/logo-white.svg'
+        'images/logo.jpg'
     ];
     
     imagesToPreload.forEach(src => {

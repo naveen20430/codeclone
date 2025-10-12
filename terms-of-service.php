@@ -21,12 +21,12 @@
                         
                         <h3 style="color: #333; margin-bottom: 20px;">Acceptance of Terms</h3>
                         <p style="color: #666; line-height: 1.6; margin-bottom: 20px;">
-                            By accessing and using Global FPO services, you accept and agree to be bound by the terms and provision of this agreement. If you do not agree to these terms, you should not use our services.
+                            By accessing and using Bookevo services, you accept and agree to be bound by the terms and provision of this agreement. If you do not agree to these terms, you should not use our services.
                         </p>
 
                         <h3 style="color: #333; margin-bottom: 20px;">Services Description</h3>
                         <p style="color: #666; line-height: 1.6; margin-bottom: 20px;">
-                            Global FPO provides outsourced accounting, bookkeeping, tax preparation, and CFO services. Our services are designed to help businesses maintain accurate financial records and comply with regulatory requirements.
+                            Bookevo provides outsourced accounting, bookkeeping, tax preparation, and CFO services. Our services are designed to help businesses maintain accurate financial records and comply with regulatory requirements.
                         </p>
 
                         <h3 style="color: #333; margin-bottom: 20px;">Client Responsibilities</h3>
@@ -44,7 +44,7 @@
 
                         <h3 style="color: #333; margin-bottom: 20px;">Contact Information</h3>
                         <p style="color: #666; line-height: 1.6;">
-                            For questions about these Terms of Service, please contact us at contact@globalfpo.com or call +61 (485) 921-100.
+                            For questions about these Terms of Service, please contact us at contact@bookevo.com or call +1-855-521-7512.
                         </p>
                     </div>
                 </div>

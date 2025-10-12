@@ -5,7 +5,7 @@
             <div class="container">
                 <div class="hero-content">
                     <div class="hero-text">
-                        <h1>Global FPO - Outsourced Accounting & Bookkeeping Firm</h1>
+                        <h1>Bookevo - Outsourced Accounting & Bookkeeping Firm</h1>
                         <p class="hero-subtitle">Expert accounting, bookkeeping, tax preparation, and CFO services for businesses worldwide</p>
                         <div class="hero-buttons">
                             <a href="contact.php" class="btn btn-primary">Get Started</a>
@@ -24,7 +24,7 @@
             <div class="container">
                 <div class="section-header">
                     <h2>Our Comprehensive Services</h2>
-                    <p>Global FPO provides a full range of outsourced accounting and financial services</p>
+                    <p>Bookevo provides a full range of outsourced accounting and financial services</p>
                 </div>
                 
                 <div class="services-grid">
@@ -42,7 +42,7 @@
                             <i class="fas fa-chart-line"></i>
                         </div>
                         <h3>CFO Services</h3>
-                        <p>Global FPO provides fractional CFOs to CPA and accounting firms who can prepare customized management reports, design KPIs & business metrics, cash flow projections, customized dashboards, forecasts, and strategic analyses.</p>
+                        <p>Bookevo provides fractional CFOs to CPA and accounting firms who can prepare customized management reports, design KPIs & business metrics, cash flow projections, customized dashboards, forecasts, and strategic analyses.</p>
                         <a href="cfo-services.php" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
                     </div>
 
@@ -51,7 +51,7 @@
                             <i class="fas fa-file-invoice-dollar"></i>
                         </div>
                         <h3>Tax Preparation</h3>
-                        <p>Global FPO provides expert tax preparers/managers for US-based CPAs & tax firms, which can peak during the busy tax season. We prepare basic to high-complexity tax returns, including 1040, 1040-NR, 1065, 1120-S, 1120, 990, and 1041.</p>
+                        <p>Bookevo provides expert tax preparers/managers for US-based CPAs & tax firms, which can peak during the busy tax season. We prepare basic to high-complexity tax returns, including 1040, 1040-NR, 1065, 1120-S, 1120, 990, and 1041.</p>
                         <a href="tax-preparation.php" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
                     </div>
 
@@ -60,7 +60,7 @@
                             <i class="fas fa-balance-scale"></i>
                         </div>
                         <h3>FS&CSA Services</h3>
-                        <p>Global FPO assists businesses in performing GAAP & regulatory-compliant accounting & reporting, including 10K, 10Q, Compilation, and other financial statements.</p>
+                        <p>Bookevo assists businesses in performing GAAP & regulatory-compliant accounting & reporting, including 10K, 10Q, Compilation, and other financial statements.</p>
                         <a href="financial-services.php" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
                     </div>
 
@@ -69,7 +69,7 @@
                             <i class="fas fa-percent"></i>
                         </div>
                         <h3>VAT Services</h3>
-                        <p>Global FPO offers sales tax services to various clients who are responsible for collecting and submitting sales taxes in all states. We assist our clients in compilation of information, preparation, and filing of sales tax returns in an efficient and timely manner.</p>
+                        <p>Bookevo offers sales tax services to various clients who are responsible for collecting and submitting sales taxes in all states. We assist our clients in compilation of information, preparation, and filing of sales tax returns in an efficient and timely manner.</p>
                         <a href="vat-services.php" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
                     </div>
 
@@ -125,7 +125,7 @@
         <section class="why-choose-us">
             <div class="container">
                 <div class="section-header">
-                    <h2>Why Choose Global FPO?</h2>
+                    <h2>Why Choose Bookevo?</h2>
                     <p>We provide comprehensive outsourced accounting solutions tailored to your business needs</p>
                 </div>
                 
@@ -170,10 +170,10 @@
             <div class="container">
                 <div class="cta-content">
                     <h2>Ready to Streamline Your Accounting?</h2>
-                    <p>Contact us today to learn how Global FPO can help your business with professional accounting and bookkeeping services</p>
+                    <p>Contact us today to learn how Bookevo can help your business with professional accounting and bookkeeping services</p>
                     <div class="contact-buttons">
                         <a href="contact.php" class="btn btn-primary">Get Quote</a>
-                        <a href="tel:+61485921100" class="btn btn-secondary">Call Now</a>
+                        <a href="tel:+18555217512" class="btn btn-secondary">Call Now</a>
                     </div>
                 </div>
             </div>

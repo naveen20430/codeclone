@@ -31,7 +31,7 @@
                 
                 <div style="max-width: 1000px; margin: 0 auto; margin-bottom: 60px;">
                     <p style="font-size: 1.2rem; line-height: 1.8; color: #666; text-align: center;">
-                        At Global FPO, we understand that maintaining accurate financial records is crucial for business success. Our experienced bookkeepers provide comprehensive services that ensure your books are always current, accurate, and compliant with industry standards.
+                        At Bookevo, we understand that maintaining accurate financial records is crucial for business success. Our experienced bookkeepers provide comprehensive services that ensure your books are always current, accurate, and compliant with industry standards.
                     </p>
                 </div>
                 
@@ -92,7 +92,7 @@
             <div class="container">
                 <div class="section-header">
                     <h2>Why Choose Our Bookkeeping Services?</h2>
-                    <p>Experience the Global FPO advantage for your bookkeeping needs</p>
+                    <p>Experience the Bookevo advantage for your bookkeeping needs</p>
                 </div>
                 
                 <div class="team-qualifications">
@@ -227,7 +227,7 @@
                     <p>Let our certified bookkeepers handle your financial records while you focus on growing your business</p>
                     <div class="contact-buttons">
                         <a href="contact.php" class="btn btn-primary">Get Started</a>
-                        <a href="tel:+61485921100" class="btn btn-secondary">Call Now</a>
+                        <a href="tel:+18555217512" class="btn btn-secondary">Call Now</a>
                     </div>
                 </div>
             </div>

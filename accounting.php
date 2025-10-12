@@ -26,7 +26,7 @@
             <div class="container">
                 <div class="section-header">
                     <h2>Comprehensive Accounting Solutions</h2>
-                    <p>Global FPO assists businesses in performing GAAP & regulatory-compliant accounting & reporting</p>
+                    <p>Bookevo assists businesses in performing GAAP & regulatory-compliant accounting & reporting</p>
                 </div>
                 
                 <div class="services-grid" id="services">
@@ -89,7 +89,7 @@
                     <p>Ensure compliance and accuracy with our expert accounting team</p>
                     <div class="contact-buttons">
                         <a href="contact.php" class="btn btn-primary">Get Started</a>
-                        <a href="tel:+61485921100" class="btn btn-secondary">Call Now</a>
+                        <a href="tel:+18555217512" class="btn btn-secondary">Call Now</a>
                     </div>
                 </div>
             </div>

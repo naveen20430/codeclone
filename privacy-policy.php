@@ -46,8 +46,8 @@
                         <h3 style="color: #333; margin-bottom: 20px;">Contact Us</h3>
                         <p style="color: #666; line-height: 1.6;">
                             If you have questions about this Privacy Policy, please contact us at:
-                            <br><strong>Email:</strong> contact@globalfpo.com
-                            <br><strong>Phone:</strong> +61 (485) 921-100
+                            <br><strong>Email:</strong> contact@bookevo.com
+                            <br><strong>Phone:</strong> +1-855-521-7512
                         </p>
                     </div>
                 </div>
